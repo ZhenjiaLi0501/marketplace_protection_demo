@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #eef2ff;
+  --bg-soft: #f8fbff;
+  --bg-card: rgba(255, 255, 255, 0.88);
+  --text-main: #1f2a44;
+  --text-muted: #7c89a8;
+  --border-soft: rgba(255, 255, 255, 0.6);
+  --shadow-soft: 0 10px 30px rgba(135, 145, 233, 0.12);
+  --primary: #5b7cff;
+  --primary-dark: #4a68eb;
+  --success: #38c793;
+  --warning: #ffb84d;
+  --danger: #ff6b6b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text-main);
+  font-family: Arial, Helvetica, sans-serif;
+  background:
+    radial-gradient(circle at top left, #dfe7ff 0%, transparent 30%),
+    radial-gradient(circle at bottom right, #e8edff 0%, transparent 25%),
+    linear-gradient(135deg, #eef2ff 0%, #f7f9ff 45%, #eef3ff 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.glass-card {
+  background: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: 24px;
+}
+
+.soft-card {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.58);
+  box-shadow: 0 6px 24px rgba(148, 163, 184, 0.12);
+  border-radius: 20px;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #24314f;
+}
+
+.section-subtitle {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.badge-soft {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.scroll-hidden::-webkit-scrollbar {
+  display: none;
+}
